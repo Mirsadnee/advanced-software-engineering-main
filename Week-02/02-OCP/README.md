@@ -70,4 +70,4 @@ Përdorni python3 nëse kështu quhet komanda në sistemin tuaj.
 
 `PricingService.price` zgjedh strategjinë nga regjistri pa degëzim sipas emrit të planit. Planet STANDARD, STUDENT, PROFESSOR, ALUMNI dhe STAFF regjistrohen te `pricing_catalog.py`; emrat e panjohur marrin tarifën e plotë. Një plan i ri mund të regjistrohet me strategji ekzistuese pa ndryshuar `PricingService.price` ose `ReservationService.reserve`.
 
-Testet kontrollojnë tarifat ekzistuese, STAFF për 10 000 centë (7 500) dhe 12 345 centë (9 258), regjistrimin e një plani të ri dhe rezervimin STAFF duke verifikuar ?mimin, pagesën dhe mesazhin. Të gjitha testet kalojnë.
+Testet kontrollojnë tarifat ekzistuese, STAFF për 10 000 centë (7 500) dhe 12 345 centë (9 258), regjistrimin e një plani të ri dhe rezervimin STAFF duke verifikuar çmimin, pagesën dhe mesazhin. Të gjitha testet kalojnë.
